@@ -1,0 +1,10 @@
+{
+  "name": "consulting-deck",
+  "displayName": "Consulting Deck · AI Garage",
+  "description": "Консалтингові презентації українською: сюжет, слайди з висновком у заголовку, редаговані графіки PowerPoint і таблиця джерел. Адаптація hire-your-mck (Brian Lee, MIT)",
+  "version": "1.0.0",
+  "author": { "name": "AI Garage" },
+  "homepage": "https://github.com/aigarageone/consulting-deck-ai-garage",
+  "repository": "https://github.com/aigarageone/consulting-deck-ai-garage",
+  "license": "MIT"
+}

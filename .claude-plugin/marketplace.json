@@ -1,0 +1,12 @@
+{
+  "name": "consulting-deck-ai-garage",
+  "owner": { "name": "AI Garage" },
+  "description": "Консалтингові презентації українською: редагований PowerPoint і Excel із джерелом кожної цифри",
+  "plugins": [
+    {
+      "name": "consulting-deck",
+      "source": "./plugin",
+      "description": "Сюжет, слайди з висновком у заголовку, редаговані графіки й таблиця джерел. Українська адаптація hire-your-mck (Brian Lee, MIT)"
+    }
+  ]
+}

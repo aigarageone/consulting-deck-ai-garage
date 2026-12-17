@@ -1,0 +1,2323 @@
+{
+ "spec_version": "0.1",
+ "mode": "deck_detailed",
+ "meta": {
+  "title": "Який ринок ЄС обрати першим",
+  "subtitle": "Польща, Чехія, Румунія, Словаччина чи Угорщина: вибір для онлайн-магазину одягу",
+  "company_name": "Приклад: онлайн-магазин одягу (вигадана компанія)",
+  "audience": "Засновник і фінансовий директор",
+  "purpose": "Обрати перший ринок у ЄС",
+  "date": "2026-12-17",
+  "language": "uk-UA",
+  "theme": "navy"
+ },
+ "storyline": {
+  "governing_thought": "Починати варто з Польщі, а не з Румунії, яка зростає найшвидше: покупців одягу там майже втричі більше, але потрібен місцевий магазин",
+  "exec_summary": [
+   {
+    "id": "1",
+    "text": "Румунія додає онлайн-покупців найшвидше, але це наслідок низького старту, а не великого ринку",
+    "supports": [
+     "1"
+    ],
+    "sub_points": [
+     {
+      "text": "За 2021–2026 роки частка онлайн-покупців зросла в Румунії на 26 відсоткових пунктів, у Польщі на 12",
+      "slide_id": "1"
+     },
+     {
+      "text": "Навіть після цього Румунія остання серед п'яти країн: онлайн купують 65% жителів, у Чехії 87%",
+      "slide_id": "1"
+     }
+    ]
+   },
+   {
+    "id": "2",
+    "text": "Найбільше покупців одягу в Польщі, але закордонному продавцеві дістатися до них важко",
+    "supports": [
+     "2",
+     "3"
+    ],
+    "sub_points": [
+     {
+      "text": "Одяг онлайн купують 11.6 млн людей у Польщі, 4 млн у Румунії та 3.6 млн у Чехії",
+      "slide_id": "2"
+     },
+     {
+      "text": "У закордонних продавців купують лише 8% жителів Польщі, а в Чехії 29%",
+      "slide_id": "3"
+     }
+    ]
+   },
+   {
+    "id": "3",
+    "text": "Запуск у три кроки з двома перевірками обмежить втрати, якщо Польща не спрацює",
+    "supports": [
+     "4"
+    ],
+    "sub_points": [
+     {
+      "text": "Спершу однакова тестова реклама в Польщі та Чехії, потім склад і повернення в Польщі",
+      "slide_id": "4"
+     },
+     {
+      "text": "Якщо конверсія в Польщі буде нижчою за 31% чеської, першим ринком стає Чехія",
+      "slide_id": "4"
+     }
+    ]
+   }
+  ],
+  "next_steps": [
+   {
+    "action": "Затвердити тест у Польщі та Чехії і межу витрат на нього",
+    "owner": "Засновник",
+    "timing": "Грудень 2026"
+   },
+   {
+    "action": "Порахувати маржу на замовлення з ПДВ, митом, доставкою та поверненнями для обох країн",
+    "owner": "Фінансовий директор",
+    "timing": "Січень 2027"
+   },
+   {
+    "action": "З'ясувати в митного брокера, які ставки мита діють для наших товарів і чи є пільга за походженням",
+    "owner": "Фінансовий директор",
+    "timing": "Січень 2027"
+   },
+   {
+    "action": "Запустити однакову рекламу польською та чеською і щотижня порівнювати конверсію",
+    "owner": "Маркетинг",
+    "timing": "Лютий–березень 2027"
+   },
+   {
+    "action": "Зібрати пропозиції від складів у Польщі, які приймають повернення",
+    "owner": "Операційний менеджер",
+    "timing": "Березень 2027"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "1",
+   "title": "Хто зростає найшвидше",
+   "exec_item_id": "1",
+   "tracker_label": "Темп"
+  },
+  {
+   "id": "2",
+   "title": "Де більше покупців і хто їх отримує",
+   "exec_item_id": "2",
+   "tracker_label": "Розмір і доступ"
+  },
+  {
+   "id": "3",
+   "title": "Як зайти без зайвого ризику",
+   "exec_item_id": "3",
+   "tracker_label": "План"
+  }
+ ],
+ "decision_audit": {
+  "constraints": [
+   {
+    "item": "Мито €3 за товарну позицію в посилках до €150 з-поза ЄС",
+    "reflected": true,
+    "effect": "робить відправлення з України дорожчим; один із доводів за склад у Польщі",
+    "slide_ids": [
+     "4"
+    ]
+   },
+   {
+    "item": "Поляки рідко купують у закордонних продавців",
+    "reflected": true,
+    "effect": "перевага в розмірі діє лише для місцевого магазину; це сказано в головній тезі",
+    "slide_ids": [
+     "es",
+     "3"
+    ]
+   },
+   {
+    "item": "Витрати компанії на склад, рекламу й повернення невідомі",
+    "reflected": false,
+    "effect": "вибір спирається на кількість покупців, а не на прибуток; маржу рахують у наступних кроках до відкриття складу",
+    "slide_ids": [
+     "4"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "option": "Почати з Чехії: там 29% жителів купують у закордонних продавців",
+    "verdict": "combined",
+    "why": "за відправлення з-за кордону Чехія рівна Польщі, але для місцевого магазину покупців одягу там утричі менше; Чехію взято в тест як запасний варіант",
+    "triage": "body",
+    "slide_ids": [
+     "3",
+     "4"
+    ]
+   },
+   {
+    "option": "Почати з Румунії, бо вона зростає найшвидше",
+    "verdict": "rejected",
+    "why": "і розмір, і приріст кількості покупців одягу в Польщі більші",
+    "triage": "body",
+    "slide_ids": [
+     "2"
+    ]
+   }
+  ],
+  "failure_threshold": {
+   "driver": "конверсія в Польщі відносно чеської",
+   "threshold": "нижче 31% чеської Чехія дає більше замовлень",
+   "range": "доступні покупці в Польщі: 2.2 млн (лише закордонні покупки) / 11.6 млн (усі покупці одягу)",
+   "triage": "body",
+   "slide_ids": [
+    "4"
+   ]
+  },
+  "consistency": {
+   "headline": "Починати варто з Польщі, але потрібен місцевий магазин",
+   "holds": true,
+   "fix": ""
+  },
+  "cases": {
+   "base": "11.6 млн покупців одягу в Польщі проти 3.6 млн у Чехії",
+   "stress": "2.2 млн проти 2.3 млн, якщо доступні лише ті, хто купує в закордонних продавців; перевага зникає",
+   "holds_in_stress": false,
+   "slide_ids": [
+    "2",
+    "3"
+   ]
+  },
+  "gates": [
+   {
+    "metric": "Конверсія в Польщі відносно чеської",
+    "threshold": "нижча за 31%",
+    "when": "кінець березня 2027",
+    "response": "почати з Чехії",
+    "slide_ids": [
+     "4"
+    ]
+   },
+   {
+    "metric": "Маржа на замовлення після ПДВ, доставки й повернень",
+    "threshold": "0 або менше",
+    "when": "кінець вересня 2027",
+    "response": "не йти в Румунію, переглянути ціни або зупинити запуск",
+    "slide_ids": [
+     "4"
+    ]
+   }
+  ]
+ },
+ "slides": [
+  {
+   "id": "c",
+   "role": "cover",
+   "status": "filled"
+  },
+  {
+   "id": "es",
+   "role": "exec_summary",
+   "status": "filled",
+   "archetype": "exec-summary",
+   "message_type": "navigation"
+  },
+  {
+   "id": "1",
+   "role": "content",
+   "section_id": "1",
+   "status": "filled",
+   "lead_message": {
+    "text": "Румунія додає онлайн-покупців найшвидше, бо починала з найнижчого рівня",
+    "highlights": [
+     "Румунія"
+    ]
+   },
+   "message_type": "item",
+   "archetype": "bar-ranking",
+   "body": {
+    "kind": "chart",
+    "chart_type": "bar",
+    "categories": [
+     "Румунія",
+     "Угорщина",
+     "Польща",
+     "Чехія",
+     "Словаччина"
+    ],
+    "series": [
+     {
+      "name": "Приріст, в. п.",
+      "points": [
+       {
+        "data_ref": "gr_RO"
+       },
+       {
+        "data_ref": "gr_HU"
+       },
+       {
+        "data_ref": "gr_PL"
+       },
+       {
+        "data_ref": "gr_CZ"
+       },
+       {
+        "data_ref": "gr_SK"
+       }
+      ]
+     }
+    ],
+    "sort": "desc",
+    "highlight": [
+     "Румунія"
+    ],
+    "value_format": "0.0",
+    "benchmark": {
+     "label": "Середнє в ЄС",
+     "point": {
+      "data_ref": "gr_EU27_2020"
+     }
+    }
+   },
+   "unit_line": "**Приріст частки людей, які купують онлайн**, відсоткові пункти, 2021–2026 роки, жителі 16–74 років",
+   "layout": {
+    "variant": "takeaway_sidebar",
+    "sidebar": {
+     "kind": "bullets",
+     "header": "Високий темп не означає великий ринок",
+     "bullets": [
+      "**Румунія:** у 2021 році онлайн купували лише 38% жителів, у 2026-му вже 65%",
+      "**Чехія і Словаччина:** онлайн купують 87% і 84% жителів, тому запасу для зростання там менше",
+      "**Одяг:** частка його покупців у Румунії з 2021 до 2024 року зросла з 17% до 28%, але досі найнижча з п'яти"
+     ]
+    }
+   },
+   "footnotes": [
+    "Частка тих, хто купував онлайн за останні 12 місяців. Дані показують кількість покупців, а не обсяг продажів"
+   ]
+  },
+  {
+   "id": "2",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "lead_message": {
+    "text": "Проте Польща має 11.6 млн покупців одягу онлайн, майже втричі більше, ніж Румунія",
+    "numbers": [
+     {
+      "text": "11.6",
+      "data_ref": "buy_PL"
+     }
+    ],
+    "highlights": [
+     "Польща"
+    ]
+   },
+   "message_type": "item",
+   "archetype": "data-table",
+   "body": {
+    "kind": "table",
+    "table_type": "data",
+    "columns": [
+     "Населення 16–74 років, млн",
+     "Купують одяг онлайн, %",
+     "Покупці одягу, млн",
+     "Приріст покупців за 2021–2024, млн"
+    ],
+    "verdict_header": "Що це означає",
+    "rows": [
+     {
+      "label": "Польща",
+      "basis": "27.8 млн × 41.7%",
+      "cells": [
+       {
+        "point": {
+         "data_ref": "pop_PL"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "c24_PL"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "buy_PL"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "add_PL"
+        }
+       }
+      ],
+      "note": "Найбільший ринок і найбільший приріст",
+      "highlight": true
+     },
+     {
+      "label": "Румунія",
+      "basis": "14.3 млн × 28.1%",
+      "cells": [
+       {
+        "point": {
+         "data_ref": "pop_RO"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "c24_RO"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "buy_RO"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "add_RO"
+        }
+       }
+      ],
+      "note": "Другий за розміром, зростає найшвидше"
+     },
+     {
+      "label": "Чехія",
+      "basis": "8.1 млн × 44.9%",
+      "cells": [
+       {
+        "point": {
+         "data_ref": "pop_CZ"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "c24_CZ"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "buy_CZ"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "add_CZ"
+        }
+       }
+      ],
+      "note": "Зрілий ринок, приріст невеликий"
+     },
+     {
+      "label": "Угорщина",
+      "basis": "7.3 млн × 39.3%",
+      "cells": [
+       {
+        "point": {
+         "data_ref": "pop_HU"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "c24_HU"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "buy_HU"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "add_HU"
+        }
+       }
+      ],
+      "note": "Зростає, але учетверо менший за Польщу"
+     },
+     {
+      "label": "Словаччина",
+      "basis": "4.1 млн × 46.2%",
+      "cells": [
+       {
+        "point": {
+         "data_ref": "pop_SK"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "c24_SK"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "buy_SK"
+        }
+       },
+       {
+        "point": {
+         "data_ref": "add_SK"
+        }
+       }
+      ],
+      "note": "Найменший, покупців не додається"
+     }
+    ]
+   },
+   "unit_line": "**Покупці одягу, взуття й аксесуарів онлайн**, 2024 рік, жителі 16–74 років, власна оцінка",
+   "footnotes": [
+    "Купували за останні 3 місяці. 2024 рік є останнім, за який Євростат показує покупки одягу; приріст пораховано за сталої кількості населення"
+   ]
+  },
+  {
+   "id": "3",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "lead_message": {
+    "text": "Ця перевага діє лише для магазину, який працює в Польщі як місцевий",
+    "highlights": [
+     "Польща"
+    ]
+   },
+   "message_type": "item",
+   "archetype": "dumbbell",
+   "body": {
+    "kind": "dumbbell",
+    "names": [
+     "У закордонних продавців",
+     "У національних продавців"
+    ],
+    "rows": [
+     {
+      "label": "Польща",
+      "from": {
+       "data_ref": "for_PL"
+      },
+      "to": {
+       "data_ref": "dom_PL"
+      },
+      "highlight": true
+     },
+     {
+      "label": "Чехія",
+      "from": {
+       "data_ref": "for_CZ"
+      },
+      "to": {
+       "data_ref": "dom_CZ"
+      },
+      "highlight": false
+     },
+     {
+      "label": "Угорщина",
+      "from": {
+       "data_ref": "for_HU"
+      },
+      "to": {
+       "data_ref": "dom_HU"
+      },
+      "highlight": false
+     },
+     {
+      "label": "Словаччина",
+      "from": {
+       "data_ref": "for_SK"
+      },
+      "to": {
+       "data_ref": "dom_SK"
+      },
+      "highlight": false
+     },
+     {
+      "label": "Румунія",
+      "from": {
+       "data_ref": "for_RO"
+      },
+      "to": {
+       "data_ref": "dom_RO"
+      },
+      "highlight": false
+     }
+    ]
+   },
+   "unit_line": "**У кого купують онлайн**, % жителів 16–74 років, 2023 рік, усі товари",
+   "layout": {
+    "variant": "takeaway_sidebar",
+    "sidebar": {
+     "kind": "bullets",
+     "header": "Для продавця з-за кордону Польща вже не попереду",
+     "rows": [
+      {
+       "label": "Польща, покупці в закордонних продавців, млн",
+       "basis": "27.8 млн × 8.0%",
+       "point": {
+        "data_ref": "fb_PL"
+       },
+       "highlight": true
+      },
+      {
+       "label": "Чехія, покупці в закордонних продавців, млн",
+       "basis": "8.1 млн × 29.0%",
+       "point": {
+        "data_ref": "fb_CZ"
+       }
+      }
+     ],
+     "bullets": [
+      "**Відправлення з-за кордону:** доступних покупців у Польщі не більше, ніж у Чехії"
+     ],
+     "implication": "Закладіть у бюджет склад і повернення в Польщі"
+    }
+   },
+   "footnotes": [
+    "Купували за останні 3 місяці. Новіших даних про країну продавця Євростат у цьому наборі не має"
+   ]
+  },
+  {
+   "id": "4",
+   "role": "content",
+   "section_id": "3",
+   "status": "filled",
+   "lead_message": {
+    "text": "Три кроки обмежують ризик: перевірити попит, відкрити місцевий магазин, потім додати Румунію",
+    "count_word": 3
+   },
+   "message_type": "structure",
+   "archetype": "process-flow",
+   "body": {
+    "kind": "process",
+    "steps": [
+     {
+      "header": "Тест попиту, січень–березень 2027",
+      "detail": [
+       "Однакова реклама в Польщі та Чехії",
+       "Старт з українців у Польщі: 856 тис. людей",
+       "Мито €3 за товарну позицію включити в ціну"
+      ],
+      "emphasis": true,
+      "point": {
+       "data_ref": "thr"
+      },
+      "footer": "Мінімальна конверсія відносно чеської"
+     },
+     {
+      "header": "Місцевий магазин, квітень–вересень 2027",
+      "detail": [
+       "Склад у Польщі або партнер, який пакує і відправляє",
+       "Повернення на польську адресу",
+       "Звичні для поляків оплата й доставка"
+      ],
+      "footer": "Далі, якщо маржа на замовлення після ПДВ, доставки й повернень більша за 0"
+     },
+     {
+      "header": "Вихід у Румунію, з жовтня 2027",
+      "detail": [
+       "Перенести схему, яка спрацювала в Польщі",
+       "Оновити розрахунок за новими даними Євростату",
+       "Порівняти вартість залучення клієнта з польською"
+      ],
+      "footer": "Умова: Польща пройшла обидві перевірки"
+     }
+    ]
+   },
+   "basis": {
+    "header": "Звідки межа 31%",
+    "terms": [
+     {
+      "point": {
+       "data_ref": "buy_CZ"
+      },
+      "caption": "млн покупців одягу в Чехії"
+     },
+     {
+      "op": "÷",
+      "point": {
+       "data_ref": "buy_PL"
+      },
+      "caption": "млн покупців одягу в Польщі"
+     },
+     {
+      "op": "=",
+      "point": {
+       "data_ref": "thr"
+      },
+      "caption": "нижче цієї межі першою стає Чехія"
+     }
+    ]
+   },
+   "footnotes": [
+    "Українці з тимчасовим захистом: Євростат (migr_asytpsm), вересень 2026. Мито діє для посилок до €150 з-поза ЄС: Єврокомісія, Access2Markets"
+   ]
+  },
+  {
+   "id": "end",
+   "role": "end_page",
+   "status": "filled"
+  }
+ ],
+ "data_points": [
+  {
+   "id": "b21_RO",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Румунія",
+   "value": 0.3849,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s1",
+   "excerpt": "geo \"RO\", indic_is \"I_BLT12\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"38.49\"",
+   "geography": "Румунія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "b26_RO",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Румунія",
+   "value": 0.6461,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "excerpt": "geo \"RO\", indic_is \"I_BLT12\", TIME_PERIOD \"2026\"; column OBS_VALUE = \"64.61\"",
+   "geography": "Румунія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "gr_RO",
+   "slide_id": "1",
+   "label": "Приріст частки онлайн-покупців, Румунія",
+   "value": 26.12,
+   "unit": "pp",
+   "period": "2021–2026",
+   "source_id": "own",
+   "derived_from": [
+    "b26_RO",
+    "b21_RO"
+   ],
+   "formula": "64.61% − 38.49%",
+   "calc": "(b26_RO - b21_RO) * 100",
+   "used_in": "стовпчик графіка"
+  },
+  {
+   "id": "b21_PL",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Польща",
+   "value": 0.6117,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s1",
+   "excerpt": "geo \"PL\", indic_is \"I_BLT12\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"61.17\"",
+   "geography": "Польща",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "b26_PL",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Польща",
+   "value": 0.7288,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "excerpt": "geo \"PL\", indic_is \"I_BLT12\", TIME_PERIOD \"2026\"; column OBS_VALUE = \"72.88\"",
+   "geography": "Польща",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "gr_PL",
+   "slide_id": "1",
+   "label": "Приріст частки онлайн-покупців, Польща",
+   "value": 11.71,
+   "unit": "pp",
+   "period": "2021–2026",
+   "source_id": "own",
+   "derived_from": [
+    "b26_PL",
+    "b21_PL"
+   ],
+   "formula": "72.88% − 61.17%",
+   "calc": "(b26_PL - b21_PL) * 100",
+   "used_in": "стовпчик графіка"
+  },
+  {
+   "id": "b21_HU",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Угорщина",
+   "value": 0.6601,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s1",
+   "excerpt": "geo \"HU\", indic_is \"I_BLT12\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"66.01\"",
+   "geography": "Угорщина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "b26_HU",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Угорщина",
+   "value": 0.7775,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "excerpt": "geo \"HU\", indic_is \"I_BLT12\", TIME_PERIOD \"2026\"; column OBS_VALUE = \"77.75\"",
+   "geography": "Угорщина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "gr_HU",
+   "slide_id": "1",
+   "label": "Приріст частки онлайн-покупців, Угорщина",
+   "value": 11.74,
+   "unit": "pp",
+   "period": "2021–2026",
+   "source_id": "own",
+   "derived_from": [
+    "b26_HU",
+    "b21_HU"
+   ],
+   "formula": "77.75% − 66.01%",
+   "calc": "(b26_HU - b21_HU) * 100",
+   "used_in": "стовпчик графіка"
+  },
+  {
+   "id": "b21_CZ",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Чехія",
+   "value": 0.7548,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s1",
+   "excerpt": "geo \"CZ\", indic_is \"I_BLT12\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"75.48\"",
+   "geography": "Чехія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "b26_CZ",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Чехія",
+   "value": 0.8684,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "excerpt": "geo \"CZ\", indic_is \"I_BLT12\", TIME_PERIOD \"2026\"; column OBS_VALUE = \"86.84\"",
+   "geography": "Чехія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "gr_CZ",
+   "slide_id": "1",
+   "label": "Приріст частки онлайн-покупців, Чехія",
+   "value": 11.36,
+   "unit": "pp",
+   "period": "2021–2026",
+   "source_id": "own",
+   "derived_from": [
+    "b26_CZ",
+    "b21_CZ"
+   ],
+   "formula": "86.84% − 75.48%",
+   "calc": "(b26_CZ - b21_CZ) * 100",
+   "used_in": "стовпчик графіка"
+  },
+  {
+   "id": "b21_SK",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Словаччина",
+   "value": 0.7532,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s1",
+   "excerpt": "geo \"SK\", indic_is \"I_BLT12\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"75.32\"",
+   "geography": "Словаччина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "b26_SK",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, Словаччина",
+   "value": 0.8369,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "excerpt": "geo \"SK\", indic_is \"I_BLT12\", TIME_PERIOD \"2026\"; column OBS_VALUE = \"83.69\"",
+   "geography": "Словаччина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "gr_SK",
+   "slide_id": "1",
+   "label": "Приріст частки онлайн-покупців, Словаччина",
+   "value": 8.37,
+   "unit": "pp",
+   "period": "2021–2026",
+   "source_id": "own",
+   "derived_from": [
+    "b26_SK",
+    "b21_SK"
+   ],
+   "formula": "83.69% − 75.32%",
+   "calc": "(b26_SK - b21_SK) * 100",
+   "used_in": "стовпчик графіка"
+  },
+  {
+   "id": "b21_EU27_2020",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, ЄС-27",
+   "value": 0.6711,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s1",
+   "excerpt": "geo \"EU27_2020\", indic_is \"I_BLT12\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"67.11\"",
+   "geography": "ЄС-27",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "b26_EU27_2020",
+   "slide_id": "1",
+   "label": "Купували онлайн за останні 12 місяців, ЄС-27",
+   "value": 0.7567,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "excerpt": "geo \"EU27_2020\", indic_is \"I_BLT12\", TIME_PERIOD \"2026\"; column OBS_VALUE = \"75.67\"",
+   "geography": "ЄС-27",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "gr_EU27_2020",
+   "slide_id": "1",
+   "label": "Приріст частки онлайн-покупців, ЄС-27",
+   "value": 8.56,
+   "unit": "pp",
+   "period": "2021–2026",
+   "source_id": "own",
+   "derived_from": [
+    "b26_EU27_2020",
+    "b21_EU27_2020"
+   ],
+   "formula": "75.67% − 67.11%",
+   "calc": "(b26_EU27_2020 - b21_EU27_2020) * 100",
+   "used_in": "стовпчик графіка"
+  },
+  {
+   "id": "pt_PL",
+   "slide_id": "2",
+   "label": "Населення, усе населення, Польща",
+   "value": 36620970,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"PL\", age \"TOTAL\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"36620970\"",
+   "geography": "Польща",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pa_PL",
+   "slide_id": "2",
+   "label": "Населення, до 5 років, Польща",
+   "value": 1630387,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"PL\", age \"Y_LT5\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"1630387\"",
+   "geography": "Польща",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pb_PL",
+   "slide_id": "2",
+   "label": "Населення, 5–9 років, Польща",
+   "value": 1942717,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"PL\", age \"Y5-9\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"1942717\"",
+   "geography": "Польща",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pc_PL",
+   "slide_id": "2",
+   "label": "Населення, 10–14 років, Польща",
+   "value": 1964886,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"PL\", age \"Y10-14\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"1964886\"",
+   "geography": "Польща",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pd_PL",
+   "slide_id": "2",
+   "label": "Населення, 15 років, Польща",
+   "value": 405654,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s4",
+   "excerpt": "geo \"PL\", age \"Y15\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"405654\"",
+   "geography": "Польща",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pe_PL",
+   "slide_id": "2",
+   "label": "Населення, 75 років і старші, Польща",
+   "value": 2910562,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"PL\", age \"Y_GE75\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"2910562\"",
+   "geography": "Польща",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pop_PL",
+   "slide_id": "2",
+   "label": "Населення 16–74 років, Польща",
+   "value": 27.77,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pt_PL",
+    "pa_PL",
+    "pb_PL",
+    "pc_PL",
+    "pd_PL",
+    "pe_PL"
+   ],
+   "formula": "усе населення − діти до 15 років включно − люди від 75 років",
+   "calc": "(pt_PL - pa_PL - pb_PL - pc_PL - pd_PL - pe_PL) / 1000000",
+   "decimals": 1
+  },
+  {
+   "id": "c21_PL",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Польща",
+   "value": 0.3404,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s2",
+   "excerpt": "geo \"PL\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"34.04\"",
+   "geography": "Польща",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "c24_PL",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Польща",
+   "value": 0.4169,
+   "unit": "%",
+   "period": "2024",
+   "source_id": "s2",
+   "excerpt": "geo \"PL\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"41.69\"",
+   "geography": "Польща",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "buy_PL",
+   "slide_id": "2",
+   "label": "Покупці одягу онлайн, Польща",
+   "value": 11.58,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_PL",
+    "c24_PL"
+   ],
+   "formula": "27.77 млн × 41.69%",
+   "calc": "pop_PL * c24_PL",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "add_PL",
+   "slide_id": "2",
+   "label": "Приріст кількості покупців одягу, Польща",
+   "value": 2.12,
+   "unit": "млн",
+   "period": "2021–2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_PL",
+    "c24_PL",
+    "c21_PL"
+   ],
+   "formula": "27.77 млн × (41.69% − 34.04%)",
+   "calc": "pop_PL * (c24_PL - c21_PL)",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують",
+    "Населення в обох роках однакове, щоб показати лише зміну поведінки"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "for_PL",
+   "slide_id": "3",
+   "label": "Купували в закордонних продавців за останні 3 місяці, Польща",
+   "value": 8.0,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"PL\", indic_is \"I_BPG_FOR\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"8.03\"",
+   "geography": "Польща",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "dom_PL",
+   "slide_id": "3",
+   "label": "Купували в національних продавців за останні 3 місяці, Польща",
+   "value": 46.8,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"PL\", indic_is \"I_BPG_DOM\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"46.81\"",
+   "geography": "Польща",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pt_RO",
+   "slide_id": "2",
+   "label": "Населення, усе населення, Румунія",
+   "value": 19067576,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"RO\", age \"TOTAL\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"19067576\"",
+   "geography": "Румунія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pa_RO",
+   "slide_id": "2",
+   "label": "Населення, до 5 років, Румунія",
+   "value": 919806,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"RO\", age \"Y_LT5\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"919806\"",
+   "geography": "Румунія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pb_RO",
+   "slide_id": "2",
+   "label": "Населення, 5–9 років, Румунія",
+   "value": 1045721,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"RO\", age \"Y5-9\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"1045721\"",
+   "geography": "Румунія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pc_RO",
+   "slide_id": "2",
+   "label": "Населення, 10–14 років, Румунія",
+   "value": 1067612,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"RO\", age \"Y10-14\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"1067612\"",
+   "geography": "Румунія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pd_RO",
+   "slide_id": "2",
+   "label": "Населення, 15 років, Румунія",
+   "value": 225289,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s4",
+   "excerpt": "geo \"RO\", age \"Y15\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"225289\"",
+   "geography": "Румунія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pe_RO",
+   "slide_id": "2",
+   "label": "Населення, 75 років і старші, Румунія",
+   "value": 1498530,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"RO\", age \"Y_GE75\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"1498530\"",
+   "geography": "Румунія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pop_RO",
+   "slide_id": "2",
+   "label": "Населення 16–74 років, Румунія",
+   "value": 14.31,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pt_RO",
+    "pa_RO",
+    "pb_RO",
+    "pc_RO",
+    "pd_RO",
+    "pe_RO"
+   ],
+   "formula": "усе населення − діти до 15 років включно − люди від 75 років",
+   "calc": "(pt_RO - pa_RO - pb_RO - pc_RO - pd_RO - pe_RO) / 1000000",
+   "decimals": 1
+  },
+  {
+   "id": "c21_RO",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Румунія",
+   "value": 0.1704,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s2",
+   "excerpt": "geo \"RO\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"17.04\"",
+   "geography": "Румунія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "c24_RO",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Румунія",
+   "value": 0.2806,
+   "unit": "%",
+   "period": "2024",
+   "source_id": "s2",
+   "excerpt": "geo \"RO\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"28.06\"",
+   "geography": "Румунія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "buy_RO",
+   "slide_id": "2",
+   "label": "Покупці одягу онлайн, Румунія",
+   "value": 4.02,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_RO",
+    "c24_RO"
+   ],
+   "formula": "14.31 млн × 28.06%",
+   "calc": "pop_RO * c24_RO",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "add_RO",
+   "slide_id": "2",
+   "label": "Приріст кількості покупців одягу, Румунія",
+   "value": 1.58,
+   "unit": "млн",
+   "period": "2021–2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_RO",
+    "c24_RO",
+    "c21_RO"
+   ],
+   "formula": "14.31 млн × (28.06% − 17.04%)",
+   "calc": "pop_RO * (c24_RO - c21_RO)",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують",
+    "Населення в обох роках однакове, щоб показати лише зміну поведінки"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "for_RO",
+   "slide_id": "3",
+   "label": "Купували в закордонних продавців за останні 3 місяці, Румунія",
+   "value": 6.8,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"RO\", indic_is \"I_BPG_FOR\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"6.82\"",
+   "geography": "Румунія",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "dom_RO",
+   "slide_id": "3",
+   "label": "Купували в національних продавців за останні 3 місяці, Румунія",
+   "value": 30.4,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"RO\", indic_is \"I_BPG_DOM\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"30.39\"",
+   "geography": "Румунія",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pt_CZ",
+   "slide_id": "2",
+   "label": "Населення, усе населення, Чехія",
+   "value": 10900555,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"CZ\", age \"TOTAL\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"10900555\"",
+   "geography": "Чехія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pa_CZ",
+   "slide_id": "2",
+   "label": "Населення, до 5 років, Чехія",
+   "value": 539772,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"CZ\", age \"Y_LT5\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"539772\"",
+   "geography": "Чехія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pb_CZ",
+   "slide_id": "2",
+   "label": "Населення, 5–9 років, Чехія",
+   "value": 591876,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"CZ\", age \"Y5-9\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"591876\"",
+   "geography": "Чехія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pc_CZ",
+   "slide_id": "2",
+   "label": "Населення, 10–14 років, Чехія",
+   "value": 596110,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"CZ\", age \"Y10-14\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"596110\"",
+   "geography": "Чехія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pd_CZ",
+   "slide_id": "2",
+   "label": "Населення, 15 років, Чехія",
+   "value": 126450,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s4",
+   "excerpt": "geo \"CZ\", age \"Y15\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"126450\"",
+   "geography": "Чехія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pe_CZ",
+   "slide_id": "2",
+   "label": "Населення, 75 років і старші, Чехія",
+   "value": 987717,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"CZ\", age \"Y_GE75\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"987717\"",
+   "geography": "Чехія",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pop_CZ",
+   "slide_id": "2",
+   "label": "Населення 16–74 років, Чехія",
+   "value": 8.06,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pt_CZ",
+    "pa_CZ",
+    "pb_CZ",
+    "pc_CZ",
+    "pd_CZ",
+    "pe_CZ"
+   ],
+   "formula": "усе населення − діти до 15 років включно − люди від 75 років",
+   "calc": "(pt_CZ - pa_CZ - pb_CZ - pc_CZ - pd_CZ - pe_CZ) / 1000000",
+   "decimals": 1
+  },
+  {
+   "id": "c21_CZ",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Чехія",
+   "value": 0.4273,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s2",
+   "excerpt": "geo \"CZ\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"42.73\"",
+   "geography": "Чехія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "c24_CZ",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Чехія",
+   "value": 0.4492,
+   "unit": "%",
+   "period": "2024",
+   "source_id": "s2",
+   "excerpt": "geo \"CZ\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"44.92\"",
+   "geography": "Чехія",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "buy_CZ",
+   "slide_id": "2",
+   "label": "Покупці одягу онлайн, Чехія",
+   "value": 3.62,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_CZ",
+    "c24_CZ"
+   ],
+   "formula": "8.06 млн × 44.92%",
+   "calc": "pop_CZ * c24_CZ",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "add_CZ",
+   "slide_id": "2",
+   "label": "Приріст кількості покупців одягу, Чехія",
+   "value": 0.18,
+   "unit": "млн",
+   "period": "2021–2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_CZ",
+    "c24_CZ",
+    "c21_CZ"
+   ],
+   "formula": "8.06 млн × (44.92% − 42.73%)",
+   "calc": "pop_CZ * (c24_CZ - c21_CZ)",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують",
+    "Населення в обох роках однакове, щоб показати лише зміну поведінки"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "for_CZ",
+   "slide_id": "3",
+   "label": "Купували в закордонних продавців за останні 3 місяці, Чехія",
+   "value": 29.0,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"CZ\", indic_is \"I_BPG_FOR\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"28.95\"",
+   "geography": "Чехія",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "dom_CZ",
+   "slide_id": "3",
+   "label": "Купували в національних продавців за останні 3 місяці, Чехія",
+   "value": 61.5,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"CZ\", indic_is \"I_BPG_DOM\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"61.51\"",
+   "geography": "Чехія",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pt_HU",
+   "slide_id": "2",
+   "label": "Населення, усе населення, Угорщина",
+   "value": 9584627,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"HU\", age \"TOTAL\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"9584627\"",
+   "geography": "Угорщина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pa_HU",
+   "slide_id": "2",
+   "label": "Населення, до 5 років, Угорщина",
+   "value": 458609,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"HU\", age \"Y_LT5\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"458609\"",
+   "geography": "Угорщина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pb_HU",
+   "slide_id": "2",
+   "label": "Населення, 5–9 років, Угорщина",
+   "value": 471368,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"HU\", age \"Y5-9\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"471368\"",
+   "geography": "Угорщина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pc_HU",
+   "slide_id": "2",
+   "label": "Населення, 10–14 років, Угорщина",
+   "value": 455202,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"HU\", age \"Y10-14\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"455202\"",
+   "geography": "Угорщина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pd_HU",
+   "slide_id": "2",
+   "label": "Населення, 15 років, Угорщина",
+   "value": 98639,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s4",
+   "excerpt": "geo \"HU\", age \"Y15\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"98639\"",
+   "geography": "Угорщина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pe_HU",
+   "slide_id": "2",
+   "label": "Населення, 75 років і старші, Угорщина",
+   "value": 825662,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"HU\", age \"Y_GE75\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"825662\"",
+   "geography": "Угорщина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pop_HU",
+   "slide_id": "2",
+   "label": "Населення 16–74 років, Угорщина",
+   "value": 7.28,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pt_HU",
+    "pa_HU",
+    "pb_HU",
+    "pc_HU",
+    "pd_HU",
+    "pe_HU"
+   ],
+   "formula": "усе населення − діти до 15 років включно − люди від 75 років",
+   "calc": "(pt_HU - pa_HU - pb_HU - pc_HU - pd_HU - pe_HU) / 1000000",
+   "decimals": 1
+  },
+  {
+   "id": "c21_HU",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Угорщина",
+   "value": 0.3138,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s2",
+   "excerpt": "geo \"HU\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"31.38\"",
+   "geography": "Угорщина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "c24_HU",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Угорщина",
+   "value": 0.3932,
+   "unit": "%",
+   "period": "2024",
+   "source_id": "s2",
+   "excerpt": "geo \"HU\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"39.32\"",
+   "geography": "Угорщина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "buy_HU",
+   "slide_id": "2",
+   "label": "Покупці одягу онлайн, Угорщина",
+   "value": 2.86,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_HU",
+    "c24_HU"
+   ],
+   "formula": "7.28 млн × 39.32%",
+   "calc": "pop_HU * c24_HU",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "add_HU",
+   "slide_id": "2",
+   "label": "Приріст кількості покупців одягу, Угорщина",
+   "value": 0.58,
+   "unit": "млн",
+   "period": "2021–2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_HU",
+    "c24_HU",
+    "c21_HU"
+   ],
+   "formula": "7.28 млн × (39.32% − 31.38%)",
+   "calc": "pop_HU * (c24_HU - c21_HU)",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують",
+    "Населення в обох роках однакове, щоб показати лише зміну поведінки"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "for_HU",
+   "slide_id": "3",
+   "label": "Купували в закордонних продавців за останні 3 місяці, Угорщина",
+   "value": 27.2,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"HU\", indic_is \"I_BPG_FOR\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"27.21\"",
+   "geography": "Угорщина",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "dom_HU",
+   "slide_id": "3",
+   "label": "Купували в національних продавців за останні 3 місяці, Угорщина",
+   "value": 52.9,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"HU\", indic_is \"I_BPG_DOM\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"52.89\"",
+   "geography": "Угорщина",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pt_SK",
+   "slide_id": "2",
+   "label": "Населення, усе населення, Словаччина",
+   "value": 5424687,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"SK\", age \"TOTAL\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"5424687\"",
+   "geography": "Словаччина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pa_SK",
+   "slide_id": "2",
+   "label": "Населення, до 5 років, Словаччина",
+   "value": 278020,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"SK\", age \"Y_LT5\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"278020\"",
+   "geography": "Словаччина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pb_SK",
+   "slide_id": "2",
+   "label": "Населення, 5–9 років, Словаччина",
+   "value": 298553,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"SK\", age \"Y5-9\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"298553\"",
+   "geography": "Словаччина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pc_SK",
+   "slide_id": "2",
+   "label": "Населення, 10–14 років, Словаччина",
+   "value": 290824,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"SK\", age \"Y10-14\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"290824\"",
+   "geography": "Словаччина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pd_SK",
+   "slide_id": "2",
+   "label": "Населення, 15 років, Словаччина",
+   "value": 56536,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s4",
+   "excerpt": "geo \"SK\", age \"Y15\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"56536\"",
+   "geography": "Словаччина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pe_SK",
+   "slide_id": "2",
+   "label": "Населення, 75 років і старші, Словаччина",
+   "value": 374125,
+   "unit": "осіб",
+   "period": "2024",
+   "source_id": "s3",
+   "excerpt": "geo \"SK\", age \"Y_GE75\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"374125\"",
+   "geography": "Словаччина",
+   "definition": "станом на 1 січня",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "pop_SK",
+   "slide_id": "2",
+   "label": "Населення 16–74 років, Словаччина",
+   "value": 4.13,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pt_SK",
+    "pa_SK",
+    "pb_SK",
+    "pc_SK",
+    "pd_SK",
+    "pe_SK"
+   ],
+   "formula": "усе населення − діти до 15 років включно − люди від 75 років",
+   "calc": "(pt_SK - pa_SK - pb_SK - pc_SK - pd_SK - pe_SK) / 1000000",
+   "decimals": 1
+  },
+  {
+   "id": "c21_SK",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Словаччина",
+   "value": 0.4888,
+   "unit": "%",
+   "period": "2021",
+   "source_id": "s2",
+   "excerpt": "geo \"SK\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2021\"; column OBS_VALUE = \"48.88\"",
+   "geography": "Словаччина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "c24_SK",
+   "slide_id": "2",
+   "label": "Купували одяг, взуття чи аксесуари онлайн за останні 3 місяці, Словаччина",
+   "value": 0.4615,
+   "unit": "%",
+   "period": "2024",
+   "source_id": "s2",
+   "excerpt": "geo \"SK\", indic_is \"I_BCLOT1\", TIME_PERIOD \"2024\"; column OBS_VALUE = \"46.15\"",
+   "geography": "Словаччина",
+   "definition": "частка жителів 16–74 років",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "buy_SK",
+   "slide_id": "2",
+   "label": "Покупці одягу онлайн, Словаччина",
+   "value": 1.91,
+   "unit": "млн",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_SK",
+    "c24_SK"
+   ],
+   "formula": "4.13 млн × 46.15%",
+   "calc": "pop_SK * c24_SK",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "add_SK",
+   "slide_id": "2",
+   "label": "Приріст кількості покупців одягу, Словаччина",
+   "value": -0.11,
+   "unit": "млн",
+   "period": "2021–2024",
+   "source_id": "own",
+   "derived_from": [
+    "pop_SK",
+    "c24_SK",
+    "c21_SK"
+   ],
+   "formula": "4.13 млн × (46.15% − 48.88%)",
+   "calc": "pop_SK * (c24_SK - c21_SK)",
+   "estimate": true,
+   "assumptions": [
+    "Частка покупців серед людей 16–74 років стосується всього населення цього віку",
+    "Населення взято станом на 1 січня 2024 року",
+    "Пораховано людей, а не гроші: суму покупок ці дані не показують",
+    "Населення в обох роках однакове, щоб показати лише зміну поведінки"
+   ],
+   "decimals": 1
+  },
+  {
+   "id": "for_SK",
+   "slide_id": "3",
+   "label": "Купували в закордонних продавців за останні 3 місяці, Словаччина",
+   "value": 28.4,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"SK\", indic_is \"I_BPG_FOR\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"28.38\"",
+   "geography": "Словаччина",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "dom_SK",
+   "slide_id": "3",
+   "label": "Купували в національних продавців за останні 3 місяці, Словаччина",
+   "value": 53.4,
+   "unit": "% жителів",
+   "period": "2023",
+   "source_id": "s5",
+   "excerpt": "geo \"SK\", indic_is \"I_BPG_DOM\", TIME_PERIOD \"2023\"; column OBS_VALUE = \"53.36\"",
+   "geography": "Словаччина",
+   "definition": "частка жителів 16–74 років, усі товари",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "fb_PL",
+   "slide_id": "3",
+   "label": "Люди, які купують у закордонних продавців, Польща",
+   "value": 2.22,
+   "unit": "млн",
+   "period": "2023",
+   "source_id": "own",
+   "derived_from": [
+    "pop_PL",
+    "for_PL"
+   ],
+   "formula": "27.77 млн × 8.03%",
+   "calc": "pop_PL * for_PL / 100",
+   "estimate": true,
+   "assumptions": [
+    "Частка стосується всіх товарів, а не лише одягу",
+    "Частку 2023 року застосовано до населення на 1 січня 2024 року"
+   ]
+  },
+  {
+   "id": "fb_CZ",
+   "slide_id": "3",
+   "label": "Люди, які купують у закордонних продавців, Чехія",
+   "value": 2.34,
+   "unit": "млн",
+   "period": "2023",
+   "source_id": "own",
+   "derived_from": [
+    "pop_CZ",
+    "for_CZ"
+   ],
+   "formula": "8.06 млн × 28.95%",
+   "calc": "pop_CZ * for_CZ / 100",
+   "estimate": true,
+   "assumptions": [
+    "Частка стосується всіх товарів, а не лише одягу",
+    "Частку 2023 року застосовано до населення на 1 січня 2024 року"
+   ]
+  },
+  {
+   "id": "thr",
+   "slide_id": "4",
+   "label": "Найнижча конверсія в Польщі відносно чеської, за якої Польща ще дає більше замовлень",
+   "value": 0.3127,
+   "unit": "%",
+   "period": "2024",
+   "source_id": "own",
+   "derived_from": [
+    "buy_CZ",
+    "buy_PL"
+   ],
+   "formula": "покупці одягу в Чехії ÷ покупці одягу в Польщі",
+   "calc": "buy_CZ / buy_PL",
+   "estimate": true,
+   "assumptions": [
+    "В обох країнах реклама охоплює однакову частку покупців одягу",
+    "Середній чек і витрати на замовлення однакові"
+   ]
+  },
+  {
+   "id": "ua_PL",
+   "slide_id": "4",
+   "label": "Українці з тимчасовим захистом, Польща",
+   "value": 856340,
+   "unit": "осіб",
+   "period": "вересень 2026",
+   "source_id": "s6",
+   "excerpt": "geo \"PL\", citizen \"UA\", TIME_PERIOD \"2026-09\"; column OBS_VALUE = \"856340\"",
+   "geography": "Польща",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "duty",
+   "slide_id": "4",
+   "label": "Тимчасове мито на посилки з-поза ЄС, за товарну позицію",
+   "value": 3,
+   "unit": "EUR",
+   "period": "з 1 липня 2026 до 1 липня 2028",
+   "source_id": "s7",
+   "excerpt": "introduces a temporary customs duty of €3 per item, applicable from 1 July 2026 to 1 July 2028",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  },
+  {
+   "id": "lim",
+   "slide_id": "4",
+   "label": "Вартість посилки, до якої діє тимчасове мито",
+   "value": 150,
+   "unit": "EUR",
+   "period": "з 1 липня 2026",
+   "source_id": "s7",
+   "excerpt": "the €3 customs duty applies to all consignments with an intrinsic value of €150 or less corresponding to distance sales (B2C) of imported goods",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-17",
+    "by": "verify.py"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "kind": "web",
+   "name": "Євростат, частка онлайн-покупців (isoc_ec_ib20)",
+   "publisher": "Євростат",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_ec_ib20/A.IND_TOTAL.I_BLT12.PC_IND.PL+CZ+RO+SK+HU+EU27_2020/?format=SDMX-CSV&startPeriod=2021",
+   "accessed": "2026-12-17",
+   "published": "2026-12-17",
+   "tier": "T1"
+  },
+  {
+   "id": "s2",
+   "kind": "web",
+   "name": "Євростат, покупці одягу онлайн (isoc_ec_ibgs)",
+   "publisher": "Євростат",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_ec_ibgs/A.IND_TOTAL.I_BCLOT1.PC_IND.PL+CZ+RO+SK+HU/?format=SDMX-CSV&startPeriod=2021",
+   "accessed": "2026-12-17",
+   "published": "2026-12-17",
+   "tier": "T1"
+  },
+  {
+   "id": "s3",
+   "kind": "web",
+   "name": "Євростат, населення за віковими групами (demo_pjangroup)",
+   "publisher": "Євростат",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/demo_pjangroup/A.NR.T.TOTAL+Y_LT5+Y5-9+Y10-14+Y_GE75.PL+CZ+RO+SK+HU/?format=SDMX-CSV&startPeriod=2024&endPeriod=2024",
+   "accessed": "2026-12-17",
+   "published": "2026-12-10",
+   "tier": "T1"
+  },
+  {
+   "id": "s4",
+   "kind": "web",
+   "name": "Євростат, населення за роком життя (demo_pjan)",
+   "publisher": "Євростат",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/demo_pjan/A.NR.Y15.T.PL+CZ+RO+SK+HU/?format=SDMX-CSV&startPeriod=2024&endPeriod=2024",
+   "accessed": "2026-12-17",
+   "published": "2026-12-10",
+   "tier": "T1"
+  },
+  {
+   "id": "s5",
+   "kind": "web",
+   "name": "Євростат, походження продавців (isoc_ec_ibos)",
+   "publisher": "Євростат",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_ec_ibos/A.IND_TOTAL.I_BPG_DOM+I_BPG_FOR.PC_IND.PL+CZ+RO+SK+HU/?format=SDMX-CSV&startPeriod=2023",
+   "accessed": "2026-12-17",
+   "published": "2026-04-17",
+   "tier": "T1"
+  },
+  {
+   "id": "s6",
+   "kind": "web",
+   "name": "Євростат, тимчасовий захист (migr_asytpsm)",
+   "publisher": "Євростат",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/migr_asytpsm/M.PER.UA.T.TOTAL.PL+CZ+RO+SK+HU/?format=SDMX-CSV&startPeriod=2026-09&endPeriod=2026-09",
+   "accessed": "2026-12-17",
+   "published": "2026-12-16",
+   "tier": "T1"
+  },
+  {
+   "id": "s7",
+   "kind": "web",
+   "name": "Європейська комісія, Access2Markets, мито €3",
+   "publisher": "Європейська комісія",
+   "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eu-applies-eu3-customs-duty-item-low-value-e-commerce-consignments",
+   "accessed": "2026-12-17",
+   "published": "2026-06-30",
+   "tier": "T1"
+  },
+  {
+   "id": "own",
+   "kind": "derived",
+   "name": "Власний розрахунок за даними Євростату"
+  }
+ ]
+}
